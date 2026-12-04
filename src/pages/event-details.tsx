@@ -15,22 +15,14 @@ const EventDetailsPage: React.FC = () => {
         <div className={styles.content}>
           <h1 className={styles.heading}>Event Structure</h1>
 
-          <p>Q: What Cubes Will be Available?</p>
-
-          <p>
-            A: Cube Submissions are open, and we&apos;ll be selecting them once
-            we&apos;re closer to the event date, but you can expect Pauper,
-            Vintage, Commander cubes and everything in between. The list of
-            cubes below will be updated as we get more submissions!
-          </p>
-
           <p>Q: Which Cubes Will I Draft?</p>
 
           <p>
-            A: Hedron Network, which is an incredible community made tool, will
-            let you rank your cubes in order of preference for each round.
-            Hedron Network then creates pods based on player preference. For
-            more information check out: http://hedron.network/
+            A: Check out our really exciting list of cubes below! As for how
+			they'll be chosen, Hedron Network, which is an incredible 
+			community made tool, will let you rank your cubes in order of 
+			preference for each round. It then creates pods based on player 
+			preference. For more information check out: http://hedron.network/
           </p>
 
           <p>Q: I Bought a Ticket But Can&apos;t Attend, What Happens?</p>

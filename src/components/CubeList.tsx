@@ -24,7 +24,7 @@ export const CubeList: React.FC<Props> = (props) => {
   return (
     <div className={styles.container}>
       <Typography.PrimaryHeading>The Cubes</Typography.PrimaryHeading>
-		Check out the cubes we currently have included in the event! More cubes announced as we get closer to the event!
+		Check out the cubes featured in our 2027 event!
       <div className={styles.cubes}>
         {cubes.map((cube) => (
           <div key={cube.name} className={styles.cube}>
