@@ -1,12 +1,98 @@
-- name: The Pauper Cube
-  url: https://cubecobra.com/cube/overview/thepaupercube
-  designer: By thepaupercube
-  designerURL: https://cubecobra.com/user/view/5d617aadc2a85f3b75fe95a3
-  imageURL: https://cards.scryfall.io/art_crop/front/4/f/4f3deefe-28bc-4e45-a0a0-ab03167e2e81.jpg?1561942156
+- name: Alt Win Con Cube
+  url: https://cubecobra.com/cube/list/a9df606c-256a-4c29-99de-078f65291079?view=mainboard
+  designer: By JoeyCans
+  designerURL: https://cubecobra.com/user/view/eb20f86e-28c3-4286-a67f-a18a175a0cda
+  imageURL: https://assets.cubecobra.com/cardimages/dd8ad3aa-3225-45ae-8343-5991f5b52269/art_crop.webp?v=1783945664
   description:
-    The original Pauper Cube, from thepaupercube.com. Formerly maintained
-    by Adam Styborski and now curated by a committee and the community 
-    surrounding it. Good clean Magic.
-- name: More Cubes Coming Soon!
+    A low-power cube that where alternative win conditions are viables paths to victory!
+- name: The Cheese Cube
+  url: https://cubecobra.com/cube/list/CheeseCube
+  designer: By frankiesmiff
+  designerURL: https://cubecobra.com/user/view/5cfb7ef9-87dc-438d-9293-de3032062291
+  imageURL: https://assets.cubecobra.com/cardimages/d01a114f-3349-4a62-bfad-0dc33b78a53f/art_crop.webp?v=1783946437
   description:
-    Check back closer to the event and stay tune to our Discord to learn about more cubes coming to the event...
+    The Cheese Cube gives players a sandbox to discover some of the jankiest win conditions without pesky creatures keeping you from pulling them off in game.
+- name: Core Set Cube
+  url: https://cubecobra.com/cube/list/87e932fc-b26a-464e-b156-27dac565a303
+  designer: By djrfenton
+  designerURL: https://cubecobra.com/user/view/562c9855-4837-46bf-8c59-e6ac207b1a8b
+  imageURL: https://assets.cubecobra.com/cardimages/686352f6-d8e7-4d31-83bd-3d087c103e75/art_crop.webp?v=1783943076
+  description:
+    A cube where every card had to be printed in a Core Set.
+- name: Family Dinner
+  url: https://cubecobra.com/cube/list/FamilyDinner
+  designer: By philjack
+  designerURL: https://cubecobra.com/user/view/29d73531-437f-442f-a00d-4eeed357127f
+  imageURL: https://assets.cubecobra.com/cardimages/0452a08e-1a04-432f-9c35-11699d7d44fe/art_crop.webp?v=1783922720
+  description:
+    An artifact synergy cube where players work out our differences over the dinner table. 
+- name: FIRES of Invention
+  url: https://cubecobra.com/cube/list/b9fddac1-5f44-408a-b463-0c90c0d276ae
+  designer: By Sentaux
+  designerURL: https://cubecobra.com/user/view/61d62a8208fe0310395fa8ca
+  imageURL: https://assets.cubecobra.com/cardimages/515aded7-16fc-498e-9736-f4853e6d5a72/art_crop.webp?v=1783932533
+  description:
+    A Pioneer cube embracing FIRE design. No Ban List. Non-errated companion rule - cast them once, direclty from the Command zone.
+- name: Gone Fishin'
+  url: https://cubecobra.com/cube/list/gonefishin
+  designer: By bumblegumption
+  designerURL: https://cubecobra.com/user/view/44285114-06bb-4c07-8698-bbd547be47ff
+  imageURL: https://assets.cubecobra.com/cardimages/52a69122-19c0-47ec-8bea-478511ba88e6/art_crop.webp?v=1783945905
+  description:
+    It's called Gone Fishin' because it starts off with a 6-pack of Kors.
+- name: The Jund Cube
+  url: https://cubecobra.com/cube/list/jund-em-out
+  designer: By tylerpug
+  designerURL: https://cubecobra.com/user/view/5d8a6015d6d574217d42c55a
+  imageURL: https://assets.cubecobra.com/cardimages/eafd7838-faf2-4216-9ff6-8b98e58d69c5/art_crop.webp?v=1783911418
+  description:
+    Jund 'em out. 
+- name: Lord of the Rings Expanded
+  url: https://cubecobra.com/cube/list/LOTRE
+  designer: By magesandmentors
+  designerURL: https://cubecobra.com/user/view/60f4720317c8b8103f315ad8
+  imageURL: https://assets.cubecobra.com/cardimages/126ea71a-9a64-4d1e-a8ca-1efce3b8346f/art_crop.webp?v=1783916146
+  description:
+    A love letter to the Lord of the Rings draft format.
+- name: Magnum Opus
+  url: https://cubecobra.com/cube/about/MagnumOpus
+  designer: By OneArseneWenger
+  designerURL: https://cubecobra.com/user/view/5ec3713c6c26474a6cda986e
+  imageURL: https://assets.cubecobra.com/cardimages/7102269a-e0d1-42a0-aa9d-fdd53b5aaebe/art_crop.webp?v=1783906047
+  description:
+    Craft your Magnum Opus from spells you draft and unleash chaos on your opponents!
+- name: The Microcosm
+  url: https://cubecobra.com/cube/list/0b8da11e-d03d-4e7e-8b59-e8f175d080ec
+  designer: By c0n3d
+  designerURL: https://cubecobra.com/user/view/5e41ffff3955fd11264cee34
+  imageURL: https://assets.cubecobra.com/cardimages/61e9c6df-1c84-4eab-9076-a4feb6347c10/art_crop.webp?v=1783941319
+  description:
+    Powerful magic at a cheap price where games begin on turn 1.
+- name: Ow
+  url: https://cubecobra.com/cube/about/ow
+  designer: By RosencrantzDies
+  designerURL: https://cubecobra.com/user/view/5dc5a61d53699c6495c07608
+  imageURL: https://assets.cubecobra.com/cardimages/7b562269-e6ec-4f8d-844e-26b272248d9d/art_crop.webp?v=1783940360
+  description:
+    "Draft 36 cards then add 4 Sign in Blood to your deck. There is a lot of otag:downside."
+- name: Scubby's Vintage Cube
+  url: https://cubecobra.com/cube/list/56a2a163-af29-4d70-86f7-1ce637fc03c4?view=mainboard
+  designer: By SummyTummies
+  designerURL: https://cubecobra.com/user/view/5fc1db3d8d49862caf849ffd
+  imageURL: https://assets.cubecobra.com/cardimages/a87606cc-fbf0-4e2c-9798-f1c935d0573d/art_crop.webp?v=1783928215
+  description:
+    A highly curated powered Vintage Cube environment with a few fun twists.
+- name: Time Cube
+  url: https://cubecobra.com/cube/list/56a2a163-af29-4d70-86f7-1ce637fc03c4?view=mainboard
+  designer: By SpokeyDokey
+  designerURL: https://cubecobra.com/user/view/608084160ab77110612bad1d
+  imageURL: https://assets.cubecobra.com/cardimages/aee1b59c-db36-4e04-82f2-17ca99b7676e/art_crop.webp?v=1783941406
+  description:
+    I have Cubed the Earth, with 4 simultaneous corner days in 1 rotation of Earth.
+- name: True Believe Cube
+  url: https://cubecobra.com/cube/list/1f4f7fb2-df3a-42db-b5ce-99d76df347dc
+  designer: By CaseyMalone
+  designerURL: https://cubecobra.com/user/view/60021afaac296110359bc2d2
+  imageURL: https://assets.cubecobra.com/cardimages/84b751d5-90d8-4fa2-91b4-7562364201f1/art_crop.webp?v=1788258494
+  description:
+    Draft your very own mighty Marvel experience! Excelsior!
