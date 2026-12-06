@@ -18,11 +18,10 @@ const EventDetailsPage: React.FC = () => {
           <p>Q: Which Cubes Will I Draft?</p>
 
           <p>
-            A: Check out our really exciting list of cubes below! As for how
-			you chose them, Hedron Network, which is an incredible 
+            A: Check out our list of cubes below! Hedron Network, an incredible 
 			community made tool, will let you rank your cubes in order of 
-			preference for each round. It then creates pods based on player 
-			preference. For more information check out: http://hedron.network/
+			preference for each round. It then creates pods for the entire 
+			event. For more information check out: http://hedron.network/
           </p>
 
           <p>Q: I Bought a Ticket But Can&apos;t Attend, What Happens?</p>
